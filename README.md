@@ -33,11 +33,7 @@ Windows 10/11, Steam, BattlEye.
 
 ## Architecture
 
-## Architecture
-
 The loader stays outside the client, reads through a handle and paints its own overlay. Nothing is injected, so a game crash never takes the tool with it.
-
-## Aim tuning
 
 ## Aim tuning
 
@@ -52,21 +48,15 @@ Start at defaults, change one value at a time and play a match between changes.
 
 ## Compatibility
 
-## Compatibility
-
 - Windows 10 21H2 and newer, Windows 11
 - borderless and windowed fullscreen
 - 16:9 and 21:9, DPI up to 150%
 
 ## Notes
 
-## Notes
-
 - keep loader and config.json together
 - close other overlays before attaching
 - first launch after a patch is slower while offsets load
-
-## Troubleshooting
 
 ## Troubleshooting
 
@@ -79,8 +69,6 @@ Start at defaults, change one value at a time and play a match between changes.
 **Values wrong after patch.** Offsets are version bound, wait for a new build.
 
 **OBS flicker.** Streamproof on plus game capture.
-
-## FAQ
 
 ## FAQ
 
